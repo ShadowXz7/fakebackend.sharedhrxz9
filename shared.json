@@ -1,0 +1,563 @@
+{
+  "AdSettings": {
+    "AdRankLimit": 35,
+    "AgeSettings": {
+      "AskAge": false,
+      "Countries": [
+        "IN",
+        "FI"
+      ]
+    },
+    "BannerSettings": {
+      "Countries": [
+        "FI"
+      ],
+      "UseBanners": false
+    },
+    "DisableForDevices": [
+      "moto g(9) play",
+      "motorola moto g(9) play",
+      "motorola moto g(9) power",
+      "motorola moto g(30)",
+      "moto e(6s)",
+      "moto e6s",
+      "motorola moto e(6s)",
+      "motorola moto e6s"
+    ],
+    "InterstitialSettings": {
+      "CountrySettings": [
+        {
+          "Country": "IN",
+          "DisableInterstitials": false,
+          "IntervalSeconds": 100
+        }
+      ],
+      "DefaultDisableInterstitials": false,
+      "DefaultIntervalSeconds": 240
+    },
+    "RewardedCount": 0,
+    "RewardedDisabled": false,
+    "UseRewardedAdLimit": true,
+    "UseTestAds": false
+  },
+  "AnalyticsSettings": {
+    "PerformanceAnalyticsIntervalMinutes": 10
+  },
+  "Animations": [
+    "animation1",
+    "animation2",
+    "animation3",
+    "animation4",
+    "animation5",
+    "animation6",
+    "animation7",
+    "animation8",
+    "animation9",
+    "animation10",
+    "animation11",
+    "animation12",
+    "animation_thriller",
+    "animation_zombie",
+    "Victory015_Shuffle",
+    "Victory016_Moonwalk",
+    "Victory017_Selfie",
+    "Victory018_Fighting",
+    "Victory019_Bow",
+    "Victory020_Floss",
+    "Victory021_Airplane",
+    "Victory024_TheWorm",
+    "Victory028_ButtShake"
+  ],
+  "Animations_v2": [
+    {
+      "ID": "animation1",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Victory",
+      "Rarity": "COMMON",
+      "Tier": 1,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "animation3",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Jumping Jacks",
+      "Rarity": "UNCOMMON",
+      "Tier": 2,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "animation4",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Celebrate",
+      "Rarity": "UNCOMMON",
+      "Tier": 2,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "animation6",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Footwork",
+      "Rarity": "UNCOMMON",
+      "Tier": 2,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "animation7",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Shimmy",
+      "Rarity": "UNCOMMON",
+      "Tier": 2,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "animation_zombie",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Zombie Dance",
+      "Rarity": "RARE",
+      "Tier": 3,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "animation2",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Sway",
+      "Rarity": "RARE",
+      "Tier": 3,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "animation5",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Ripaska",
+      "Rarity": "RARE",
+      "Tier": 3,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "animation8",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Breakdown",
+      "Rarity": "RARE",
+      "Tier": 3,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "animation9",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Posing",
+      "Rarity": "RARE",
+      "Tier": 3,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "animation10",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Backflip",
+      "Rarity": "RARE",
+      "Tier": 3,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "Victory015_Shuffle",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Shuffle",
+      "Rarity": "RARE",
+      "Tier": 3,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "Victory017_Selfie",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Selfie",
+      "Rarity": "RARE",
+      "Tier": 3,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "Victory018_Fighting",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Fighting",
+      "Rarity": "RARE",
+      "Tier": 3,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "Victory019_Bow",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Bow",
+      "Rarity": "RARE",
+      "Tier": 3,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "Victory022_TheRobot",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "The Robot",
+      "Rarity": "RARE",
+      "Tier": 3,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "Victory026_Hearts",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "<3",
+      "Rarity": "RARE",
+      "Tier": 3,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "Victory031_ShadowBoxing",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Shadow Boxing",
+      "Rarity": "RARE",
+      "Tier": 3,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "Victory032_CraneKick",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Crane Kick",
+      "Rarity": "RARE",
+      "Tier": 3,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "Victory041_FlexingMuscles",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Gym Flex",
+      "Rarity": "RARE",
+      "Tier": 3,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "Victory042_Samba",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Samba Dance",
+      "Rarity": "RARE",
+      "Tier": 3,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "Victory047_RabbitImitation",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Bunny Hop",
+      "Rarity": "RARE",
+      "Tier": 3,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "Victory049_TheMacarena",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "The Macarena",
+      "Rarity": "RARE",
+      "Tier": 3,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "animation_thriller",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Thriller Dance",
+      "Rarity": "EPIC",
+      "Tier": 4,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "animation11",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Dab",
+      "Rarity": "EPIC",
+      "Tier": 4,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "animation12",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "ROFL",
+      "Rarity": "EPIC",
+      "Tier": 4,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "Victory016_Moonwalk",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Moonwalk",
+      "Rarity": "EPIC",
+      "Tier": 4,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "Victory020_Floss",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Floss",
+      "Rarity": "EPIC",
+      "Tier": 4,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "Victory021_Airplane",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Airplane",
+      "Rarity": "EPIC",
+      "Tier": 4,
+      "RequiredShards": 0
+    },
+    {
+      "ID": "Victory024_TheWorm",
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "The Worm",
+      "Rarity": "EPIC",
+      "Tier": 4,
+     4
+String[] partyMembers = new String[100];
+int count = 0;
+
+void addMember(String player) {
+    if (!isMember(player) && count < partyMembers.length) {
+        partyMembers[count++] = player;
+        System.out.println(player + " has joined the party.");
+    } else if (isMember(player)) {
+        System.out.println(player + " is already in the party.");
+    }
+}
+
+void removeMember(String player) {
+    for (int i = 0; i < count; i++) {
+        if (partyMembers[i].equals(player)) {
+            for (int j = i; j < count - 1; j++) {
+                partyMembers[j] = partyMembers[j + 1];
+            }
+            partyMembers[--count] = null;
+            System.out.println(player + " has left the party.");
+            return;
+        }
+    }
+    System.out.println(player + " is not in the party.");
+}
+
+boolean isMember(String player) {
+    for (int i = 0; i < count; i++) {
+        if (partyMembers[i].equals(player)) return true;
+    }
+    return false;
+}
+
+void listMembers() {
+    System.out.println("Party Members:");
+    for (int i = 0; i < count; i++) {
+        System.out.println("- " + partyMembers[i]);
+    }
+}
+
+addMember("Alice");
+addMember("Bob");
+listMembers();
+removeMember("Alice");
+listMembers();
+{
+  "maps": [
+    { "id": "level1_whirly", "name": "Spin go round" },
+    { "id": "level2_tile", "name": "Tile Fall" },
+    { "id": "level3_ice", "name": "Icy Height" },
+    { "id": "level4_pushy", "name": "Humble Stumble" },
+    { "id": "level5_pivot", "name": "Pivot Push" },
+    { "id": "level6_hill", "name": "Cannon Climb" },
+    { "id": "level7_moving", "name": "Over Under" },
+    { "id": "level8_honey", "name": "Honey Drop" },
+    { "id": "level9_seesaw", "name": "Floor Flip" },
+    { "id": "level10_soccer", "name": "Stumble Soccer" },
+    { "id": "level11_lava", "name": "Lava Rush" },
+    { "id": "level12_bomb", "name": "Bombardment" },
+    { "id": "level13_gravity", "name": "Space Race" },
+    { "id": "level14_slide", "name": "Super Slide" },
+    { "id": "level15_laser", "name": "Laser Tracer" },
+    { "id": "level16_temple", "name": "Lost Temple" },
+    { "id": "level17_rocket", "name": "Rocket" },
+    { "id": "level18_jungle", "name": "Jungle Roll" },
+    { "id": "level19_block", "name": "Block Dash" }
+  ],
+  "skins": [
+    { "id": 1, "name": "Skin_1" },
+    { "id": 2, "name": "Skin_2" },
+    { "id": 3, "name": "Skin_3" }
+  ],
+  "emotes": [
+    { "id": 1, "name": "Emote_1" },
+    { "id": 2, "name": "Emote_2" }
+  ],
+  "animations": [
+    { "id": 1, "name": "Animation_1" },
+    { "id": 2, "name": "Animation_2" }
+  ],
+  "custom_party": {
+    "id": "party_001",
+    "name": "Minha Sala Custom",
+    "maxPlayers": 32,
+    "host": "PlayerHost123",
+    "map": "level19_block",
+    "availableMaps": [
+      { "id": "level1_whirly", "name": "Spin go round" },
+      { "id": "level2_tile", "name": "Tile Fall" },
+      { "id": "level3_ice", "name": "Icy Height" },
+      { "id": "level4_pushy", "name": "Humble Stumble" },
+      { "id": "level5_pivot", "name": "Pivot Push" },
+      { "id": "level6_hill", "name": "Cannon Climb" },
+      { "id": "level7_moving", "name": "Over Under" },
+      { "id": "level8_honey", "name": "Honey Drop" },
+      { "id": "level9_seesaw", "name": "Floor Flip" },
+      { "id": "level10_soccer", "name": "Stumble Soccer" },
+      { "id": "level11_lava", "name": "Lava Rush" },
+      { "id": "level12_bomb", "name": "Bombardment" },
+      { "id": "level13_gravity", "name": "Space Race" },
+      { "id": "level14_slide", "name": "Super Slide" },
+      { "id": "level15_laser", "name": "Laser Tracer" },
+      { "id": "level16_temple", "name": "Lost Temple" },
+      { "id": "level17_rocket", "name": "Rocket" },
+      { "id": "level18_jungle", "name": "Jungle Roll" },
+      { "id": "level19_block", "name": "Block Dash" }
+    ],
+    "skinsEnabled": true,
+    "emotesEnabled": true,
+    "animationsEnabled": true,
+    "settings": {
+      "allowSpectators": true,
+      "privateRoom": false,
+      "password": ""
+    }
+  }
+    }
+{
+  "CustomParty": {
+    "CurrentRoomCode": "",
+    "MaxPlayers": 32,
+    "SelectedMap": "Block Dash",
+    "AvailableMaps": [
+      { "Code": "level1_whirly", "Name": "Spin Go Round" },
+      { "Code": "level2_tile", "Name": "Tile Fall" },
+      { "Code": "level3_ice", "Name": "Icy Height" },
+      { "Code": "level4_pushy", "Name": "Humble Stumble" },
+      { "Code": "level5_pivot", "Name": "Pivot Push" },
+      { "Code": "level6_hill", "Name": "Cannon Climb" },
+      { "Code": "level7_moving", "Name": "Over Under" },
+      { "Code": "level8_honey", "Name": "Honey Drop" },
+      { "Code": "level9_seesaw", "Name": "Floor Flip" },
+      { "Code": "level10_soccer", "Name": "Stumble Soccer" },
+      { "Code": "level11_lava", "Name": "Lava Rush" },
+      { "Code": "level12_bomb", "Name": "Bombardment" },
+      { "Code": "level13_gravity", "Name": "Space Race" },
+      { "Code": "level14_slide", "Name": "Super Slide" },
+      { "Code": "level15_laser", "Name": "Laser Tracer" },
+      { "Code": "level16_temple", "Name": "Lost Temple" },
+      { "Code": "level17_rocket", "Name": "Rocket" },
+      { "Code": "level18_jungle", "Name": "Jungle Roll" },
+      { "Code": "level19_block", "Name": "Block Dash" }
+    ],
+    "FakeRooms": {},
+    "UI": {
+      "Title": "Custom Party",
+      "Inputs": {
+        "RoomCode": {
+          "Placeholder": "Room Code",
+          "Position": { "x": 0, "y": 120 },
+          "Size": { "width": 300, "height": 50 }
+        },
+        "MaxPlayers": {
+          "Placeholder": "Max Players (2-32)",
+          "Position": { "x": 0, "y": 40 },
+          "Size": { "width": 300, "height": 50 },
+          "DefaultValue": 32
+        }
+      },
+      "Dropdown": {
+        "Name": "MapDropdown",
+        "Position": { "x": 0, "y": -40 },
+        "Size": { "width": 250, "height": 50 },
+        "Options": [
+          "Spin Go Round",
+          "Tile Fall",
+          "Icy Height",
+          "Humble Stumble",
+          "Pivot Push",
+          "Cannon Climb",
+          "Over Under",
+          "Honey Drop",
+          "Floor Flip",
+          "Stumble Soccer",
+          "Lava Rush",
+          "Bombardment",
+          "Space Race",
+          "Super Slide",
+          "Laser Tracer",
+          "Lost Temple",
+          "Rocket",
+          "Jungle Roll",
+          "Block Dash"
+        ]
+      },
+      "Buttons": {
+        "Host": {
+          "Text": "Host",
+          "Position": { "x": -150, "y": -150 },
+          "Size": { "width": 140, "height": 50 },
+          "Color": { "r": 0.3, "g": 0.8, "b": 1, "a": 1 }
+        },
+        "Join": {
+          "Text": "Join",
+          "Position": { "x": 150, "y": -150 },
+          "Size": { "width": 140, "height": 50 },
+          "Color": { "r": 0.3, "g": 0.8, "b": 1, "a": 1 }
+        }
+      },
+      "Background": {
+        "Color": { "r": 0.1, "g": 0.1, "b": 0.2, "a": 0.85 }
+      },
+      "TitleText": {
+        "FontSize": 50,
+        "Alignment": "Center",
+        "Color": { "r": 0.3, "g": 0.8, "b": 1, "a": 1 },
+        "Position": { "x": 0, "y": -50 }
+      }
+    },
+    "RoomLogic": {
+      "GenerateRoomCode": {
+        "Chars": "ABCDEFGHJKLMNPQRSTUVWXYZ123456789",
+        "Length": 5
+      },
+      "HostRoom": {
+        "Action": "Create a room, generate code, add host player to FakeRooms"
+      },
+      "JoinRoom": {
+        "Action": "Join a room if it exists and has available slots"
+      }
+    }
+  }
+}
